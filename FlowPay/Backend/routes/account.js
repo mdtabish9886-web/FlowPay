@@ -1,6 +1,6 @@
 const express = require("express");
 const { authMiddleware } = require("../middleware");
-const { Account } = require("../db");
+const { Account } = require("./db")
 const zod = require("zod");
 const { default: mongoose } = require("mongoose");
 const router = express.Router();
