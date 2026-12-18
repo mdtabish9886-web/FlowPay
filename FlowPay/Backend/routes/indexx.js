@@ -14,6 +14,4 @@ app.get("/", (req, res) => {
     message: "Invalid Request",
   });
 });
-
-app.listen(process.env.PORT);
 app.listen(process.env.PORT || 3000);
