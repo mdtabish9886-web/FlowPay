@@ -1,8 +1,8 @@
 const express = require("express");
 
-const { User, Account } = require("../db");
+const { User, Account } = require("./db");
 const jwt = require("jsonwebtoken");
-const { JWT_SECRET } = require("../config");
+const { JWT_SECRET } = require("./config");
 const zod = require("zod");
 const router = express.Router();
 const { authMiddleware } = require("../middleware");
